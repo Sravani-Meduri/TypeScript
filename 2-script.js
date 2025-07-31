@@ -27,7 +27,7 @@ var Student_Details = {
     "loc": "Banglore"
 };
 var Student_Details1 = {
-    "name": "Ronit",
+    "name": "Ronit", //here ? refers to optionla parameters i.e. even if we donot assign value for taht, we will not get any error
     "ID": 23,
     "status": true,
 };
